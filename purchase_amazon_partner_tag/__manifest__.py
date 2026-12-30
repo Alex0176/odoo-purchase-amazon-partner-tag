@@ -2,9 +2,9 @@
 # Proprietary - internal use only.
 {
     "name": "Amazon Partner Tag for Company Purchases",
-    "summary": "Once a day after login, staff open Amazon with the company's own partner tag, "
+    "summary": "Once a day after login, staff open Amazon through the company's own partner link, "
                "so that no third-party partner link is attached to company purchases.",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.2.0",
     "category": "Supply Chain/Purchase",
     "author": "Biricon IT Services GmbH",
     "website": "https://www.biricon.eu/",
