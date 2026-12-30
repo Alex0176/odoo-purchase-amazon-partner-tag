@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.amazon.partner.tag</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="purchase.res_config_settings_view_form_purchase"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='purchase_setting_container']" position="after">
+                <block title="Amazon" name="amazon_partner_tag_container">
+                    <setting id="amazon_partner_tag" company_dependent="1" string="Own Partner Tag"
+                             help="Once a day after login, every internal user is offered to open Amazon with this tag. It replaces a partner link of somebody else in that browser, so that company purchases do not appear in a third party's partner reports.">
+                        <div class="content-group">
+                            <div class="row mt16">
+                                <label for="amazon_partner_tag" string="Tag" class="col-lg-4 o_light_label"/>
+                                <field name="amazon_partner_tag" placeholder="mycompany-21"/>
+                            </div>
+                            <div class="row">
+                                <label for="amazon_partner_marketplace" string="Marketplace" class="col-lg-4 o_light_label"/>
+                                <field name="amazon_partner_marketplace"/>
+                            </div>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,166 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* purchase_amazon_partner_tag
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 07:04+0000\n"
+"PO-Revision-Date: 2026-12-30 07:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: purchase_amazon_partner_tag
+#: model_terms:ir.ui.view,arch_db:purchase_amazon_partner_tag.res_config_settings_view_form
+msgid "Amazon"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_res_company__amazon_partner_marketplace
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_res_config_settings__amazon_partner_marketplace
+msgid "Amazon Marketplace"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_res_company__amazon_partner_tag
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_res_config_settings__amazon_partner_tag
+msgid "Amazon Partner Tag"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#. odoo-javascript
+#: code:addons/purchase_amazon_partner_tag/static/src/amazon_tag_service.js:0
+msgid "Amazon: company tag"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model,name:purchase_amazon_partner_tag.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model,name:purchase_amazon_partner_tag.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_ir_http__display_name
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_res_company__display_name
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model,name:purchase_amazon_partner_tag.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_ir_http__id
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_res_company__id
+#: model:ir.model.fields,field_description:purchase_amazon_partner_tag.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model_terms:ir.ui.view,arch_db:purchase_amazon_partner_tag.res_config_settings_view_form
+msgid "Marketplace"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#. odoo-javascript
+#: code:addons/purchase_amazon_partner_tag/static/src/amazon_tag_service.js:0
+msgid "Not today"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model_terms:ir.ui.view,arch_db:purchase_amazon_partner_tag.res_config_settings_view_form
+msgid ""
+"Once a day after login, every internal user is offered to open Amazon with "
+"this tag. It replaces a partner link of somebody else in that browser, so "
+"that company purchases do not appear in a third party's partner reports."
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#. odoo-javascript
+#: code:addons/purchase_amazon_partner_tag/static/src/amazon_tag_service.js:0
+msgid "Open Amazon"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#. odoo-javascript
+#: code:addons/purchase_amazon_partner_tag/static/src/amazon_tag_service.js:0
+msgid ""
+"Open Amazon once with the company's partner tag before you order today."
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model_terms:ir.ui.view,arch_db:purchase_amazon_partner_tag.res_config_settings_view_form
+msgid "Own Partner Tag"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model_terms:ir.ui.view,arch_db:purchase_amazon_partner_tag.res_config_settings_view_form
+msgid "Tag"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#. odoo-python
+#: code:addons/purchase_amazon_partner_tag/models/res_company.py:0
+msgid ""
+"The Amazon partner tag may only contain letters, digits and hyphens, for "
+"example mycompany-21."
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields,help:purchase_amazon_partner_tag.field_res_company__amazon_partner_tag
+#: model:ir.model.fields,help:purchase_amazon_partner_tag.field_res_config_settings__amazon_partner_tag
+msgid ""
+"The tag of the company's own Amazon partner account, for example "
+"mycompany-21. Empty switches the daily reminder off."
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields.selection,name:purchase_amazon_partner_tag.selection__res_company__amazon_partner_marketplace__www_amazon_co_uk
+msgid "amazon.co.uk"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields.selection,name:purchase_amazon_partner_tag.selection__res_company__amazon_partner_marketplace__www_amazon_com
+msgid "amazon.com"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields.selection,name:purchase_amazon_partner_tag.selection__res_company__amazon_partner_marketplace__www_amazon_de
+msgid "amazon.de"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields.selection,name:purchase_amazon_partner_tag.selection__res_company__amazon_partner_marketplace__www_amazon_es
+msgid "amazon.es"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields.selection,name:purchase_amazon_partner_tag.selection__res_company__amazon_partner_marketplace__www_amazon_fr
+msgid "amazon.fr"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields.selection,name:purchase_amazon_partner_tag.selection__res_company__amazon_partner_marketplace__www_amazon_it
+msgid "amazon.it"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model:ir.model.fields.selection,name:purchase_amazon_partner_tag.selection__res_company__amazon_partner_marketplace__www_amazon_nl
+msgid "amazon.nl"
+msgstr ""
+
+#. module: purchase_amazon_partner_tag
+#: model_terms:ir.ui.view,arch_db:purchase_amazon_partner_tag.res_config_settings_view_form
+msgid "mycompany-21"
+msgstr ""
