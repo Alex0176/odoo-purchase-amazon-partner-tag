@@ -42,6 +42,14 @@ class TestAmazonLink(TransactionCase):
                 self.env.company.amazon_partner_interval = bad
                 self.env.company.flush_recordset()
 
+    def test_saving_another_setting_stores_no_link(self):
+        settings = self.env["res.config.settings"].create({})
+        self.assertFalse(settings.amazon_partner_link)
+        self.assertEqual(settings.amazon_partner_interval, 0)
+        settings.execute()
+        self.assertFalse(self.env.company.amazon_partner_link)
+        self.assertFalse(self.env.company._amazon_partner_info())
+
     def test_every_company_has_its_own_link(self):
         other = self.env["res.company"].create({"name": "Other Ltd"})
         self.env.company.amazon_partner_link = "firma-21"

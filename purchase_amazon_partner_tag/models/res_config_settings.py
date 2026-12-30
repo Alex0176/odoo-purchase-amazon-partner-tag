@@ -6,6 +6,8 @@ from odoo import fields, models
 class ResConfigSettings(models.TransientModel):
     _inherit = "res.config.settings"
 
-    amazon_partner_link = fields.Char(related="company_id.amazon_partner_link", readonly=False, default="https://www.amazon.de/b?ascsubtag=992003560224671&ie=UTF8&node=27010405031&tag=milesandmore-21")
-    amazon_partner_interval = fields.Integer(related="company_id.amazon_partner_interval", readonly=False, default=1440)
-    amazon_partner_notice = fields.Boolean(related="company_id.amazon_partner_notice", readonly=False, default=False)
+    # no defaults here: a default on a related settings field is written to the company
+    # as soon as any other setting is saved
+    amazon_partner_link = fields.Char(related="company_id.amazon_partner_link", readonly=False)
+    amazon_partner_interval = fields.Integer(related="company_id.amazon_partner_interval", readonly=False)
+    amazon_partner_notice = fields.Boolean(related="company_id.amazon_partner_notice", readonly=False)

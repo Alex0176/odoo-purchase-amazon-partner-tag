@@ -4,7 +4,7 @@
     "name": "Amazon Partner Tag for Company Purchases",
     "summary": "Once a day after login, staff open Amazon through the company's own partner link, "
                "so that no third-party partner link is attached to company purchases.",
-    "version": "19.0.1.2.1",
+    "version": "19.0.1.2.2",
     "category": "Supply Chain/Purchase",
     "author": "Biricon IT Services GmbH",
     "website": "https://www.biricon.eu/",
